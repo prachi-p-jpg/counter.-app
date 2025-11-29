@@ -8,9 +8,10 @@ body{
     background-color: white;
     width:600px;
     height:380px;
+    max-width:90%;
     border-radius:30px;
     padding-top:20px;
-    margin-left:360px;
+    margin:0 auto;
     box-shadow: 0px 0px 30px -10px;
 }
 .counter h1{
@@ -41,7 +42,8 @@ body{
     font-size:20px;
 }
 .buttons button{
-    font-size:10px;
+    font-size:12px;
+    padding:10px;
 }
 }
 /* Tablet */
@@ -71,7 +73,7 @@ body{
     font-size:30px;
 }
 .buttons button{
-    font-size:15px;
+    font-size:17px;
 }
 }
 /* Large screens */
