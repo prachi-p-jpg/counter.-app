@@ -29,3 +29,63 @@ body{
     margin:30px;
     margin-top:50px;
 }
+/* mobile */
+@media(max-width:480px){
+  .counter{
+    width:300px;
+  }
+  .counter h1{
+    font-size:30px;
+}
+.counter h2{
+    font-size:20px;
+}
+.buttons button{
+    font-size:10px;
+}
+}
+/* Tablet */
+@media(max-width:768px){
+ .counter{
+    width:350px;
+  }
+  .counter h1{
+    font-size:35px;
+}
+.counter h2{
+    font-size:25px;
+}
+.buttons button{
+    font-size:15px;
+}
+}
+/* Small laptop */
+@media(max-width:1024px){
+ .counter{
+    width:400px;
+  }
+  .counter h1{
+    font-size:40px;
+}
+.counter h2{
+    font-size:30px;
+}
+.buttons button{
+    font-size:15px;
+}
+}
+/* Large screens */
+@media(max-width:1200px){
+ .counter{
+    width:600px;
+  }
+  .counter h1{
+    font-size:50px;
+}
+.counter h2{
+    font-size:40px;
+}
+.buttons button{
+    font-size:20px;
+}
+}
