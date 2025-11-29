@@ -39,11 +39,13 @@ body{
     font-size:30px;
 }
 .counter h2{
-    font-size:20px;
+    font-size:32px;
+    margin:10px 0;
 }
 .buttons button{
     font-size:12px;
-    padding:10px;
+   padding:10px;
+   margin-top:10px;
 }
 }
 /* Tablet */
